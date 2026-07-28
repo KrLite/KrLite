@@ -6,24 +6,24 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github.com/KrLite/KrLite/blob/artwork/Code 128/KrLite/KrLite White.png?raw=true"
+      srcset="https://github.com/KrLite/KrLite/blob/artwork/Code%20128/KrLite/KrLite%20White.png?raw=true"
      />
     <img
       height="24"
       align="right"
-      src="https://github.com/KrLite/KrLite/blob/artwork/Code 128/KrLite/KrLite Black.png?raw=true"
+      src="https://github.com/KrLite/KrLite/blob/artwork/Code%20128/KrLite/KrLite%20Black.png?raw=true"
      />
   </picture>
   
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github.com/KrLite/KrLite/blob/artwork/**blooming**/Icon White.png?raw=true"
+      srcset="https://github.com/KrLite/KrLite/blob/artwork/**blooming**/Icon%20White.png?raw=true"
      />
     <img
       height="24"
       align="right"
-      src="https://github.com/KrLite/KrLite/blob/artwork/**blooming**/Icon Black.png?raw=true"
+      src="https://github.com/KrLite/KrLite/blob/artwork/**blooming**/Icon%20Black.png?raw=true"
      />
   </picture>
 </a>
