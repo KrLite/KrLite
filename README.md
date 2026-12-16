@@ -1,4 +1,4 @@
-# KrLite artwork
+# KrLite Artwork
 
 ## Blooming
 
